@@ -1,0 +1,7 @@
+start-frequency,50
+final-frequency,75
+step-frequency,0.2
+wait-time,10
+meas.-time,3
+meas.-count,300
+time-constance,10

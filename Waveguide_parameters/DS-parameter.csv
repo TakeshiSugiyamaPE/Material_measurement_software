@@ -1,0 +1,10 @@
+Item,LO,RF
+VbandHarmonic,14,4
+WbandHarmonic,10,6
+IfFrequency,1.8,0
+VbandOutput,9,8
+WbandOutput,11,-8
+PowerMin,-10,-15
+VbandFirstFrequency,50,50
+WbandFirstFrequency,75,75
+StepTime,0.2,0.2
